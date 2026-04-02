@@ -1,0 +1,7 @@
+pandas
+numpy
+seaborn
+matplotlibpip 
+scikit-learn
+lightgbm
+recommenders
